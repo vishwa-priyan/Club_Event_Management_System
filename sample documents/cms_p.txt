@@ -1,0 +1,42 @@
+create an club management system for colleges for creating, managing events,
+it should be a club based login, each club can upload their logo, college logo, club name, college name etc not limited
+it should have features to
+create events
+upload event poster
+upload permission letter
+generate WhatsApp report of the event
+upload addition paper documents
+upload attendance sheet of each event
+venue management
+upload event circular
+upload a sample certificate of participant
+upload report of that event
+upload bill of that event
+upload all picturesof the event
+
+while creating event, it should ask basic details and including
+event resource person, organizers, faculty coordinator, venue,
+date time as a period/specific, etc but not limited to this
+
+it is an ai supported web app
+use ai to get auto generate WhatsApp report with the event details,
+to generate permission letter, circular, to generate event report after the event
+(eg for permission, report and circular letter is in the folder)
+example format for whatsapp report(*PSG INSTITUTE OF TECHNOLOGY AND APPLIED RESEARCH* 
+
+
+The NSS Unit of PSG Institute of Technology and Applied Research organized a rally on the theme “Go Green, Live Green” on 25th October 2025 at Neelambur locality. The rally aimed to create awareness among the public about the importance of protecting the environment and promoting sustainable living. All the NSS volunteers participated enthusiastically, holding placards and raising slogans that emphasized the need to plant more trees, reduce pollution, and adopt eco-friendly habits. The event was graced by Mr. Shyamkumar, Secretary of Neelambur Panchayat, who encouraged the students with a motivating speech highlighting the role of youth in building a greener future. His words inspired everyone to take small but meaningful steps toward environmental conservation. The rally was successfully organized under the guidance of the faculty coordinators:DR.P.CHINNARAJ and DR.D.THANGARAJU whose constant support and direction made the event a grand success.)(*The Orator’s Arena* 
+
+The National Service Scheme of PSG Institute of Technology and Applied Research successfully organized “The Orator’s Arena”, a Speech and Anchoring Competition, on 4th November 2025 at Venue: E3 308. The event provided a vibrant platform for NSS volunteers to exhibit their eloquence, confidence, and creativity. It witnessed enthusiastic participation, with students showcasing remarkable communication and presentation skills through powerful speeches and engaging anchoring performances. The occasion was graced by Dr. Gandhimathi, Associate Professor of the Department of English, PSG iTech, who served as the Chief Guest and inspired the participants with her insightful address on the significance of effective communication and public speaking. The event was meticulously organized under the guidance of the faculty coordinators Dr. P. Chinnaraj and Dr. D. Thangaraju, whose constant support and direction contributed to its grand success. “The Orator’s Arena” stood as a testament to the talent and enthusiasm of the NSS volunteers, leaving an enduring impact on all who attended.)
+
+after the event it should be able to add total participants and many other fields etc
+
+all the code files and uploads should be organized in file structure of ach event and club
+
+the ui should be formal organized
+
+Frontend: Reactjs
+Backend: FastAPImbic
+Database: PostgreSQL
+Authentication: JWT + Role-Based Access Control
+AI: Gemini via a backend AI service
